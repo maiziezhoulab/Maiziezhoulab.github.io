@@ -24,6 +24,10 @@ Lab members are **bold**.
 Used Xin Maizie Zhou (X. M. Zhou) for publications after 2022. 
 
 ## Preprints/Under Review
+- **Capabilities and limitations of methods for clonal and phylogenetic inference from single-cell DNA sequencing data.**   
+  **W. Yuan**†, **K. Tang**†, L. Zhang, X. Mallory*, **X. M. Zhou**\*.          
+ _bioRxiv_ (2026)
+  
 - **ComProg resolves spatial cell-cell communication into dynamic communication programs and receiver responses.**   
   **X. Zhang**, **M. B. Xie**, **Y. H. Liu**, T. H. Hwang, H. Yang, **X. M. Zhou**\*.          
   [_bioRxiv_ (2026)](https://www.biorxiv.org/content/10.64898/2026.11.25.769231v1)
@@ -79,7 +83,7 @@ Used Xin Maizie Zhou (X. M. Zhou) for publications after 2022.
 ### 2026
 - **scLongTree: an accurate computational tool to infer the longitudinal tree for single-cell DNA sequencing data.**  
   R. Khan†, P. Bhattarai†, L. Zhang, **X. M. Zhou**\*, X. Mallory\*.          
-  _Briefings in Bioinformatics_ (2026) (accepted) 
+  _Briefings in Bioinformatics_ (2026) (in press) 
   
 - **Spatial transcriptomics reveals organizational properties of mouse spinal cord and alterations in neuropathic pain.**     
   Q. Wang†, **Y. Hu**†, **Y. Zhu**, J. Peng, E. Osei-Asante, G. Chelliah, M. Sobanko, B. Sanchez, D. D. Ginty\*, **X. M. Zhou\***, S. Meltzer\*.  
@@ -87,7 +91,7 @@ Used Xin Maizie Zhou (X. M. Zhou) for publications after 2022.
 
 - **Integrating lung tissue-based transcriptome-wide association study with single-cell RNA-sequencing uncovers susceptibility genes and cell types underlying lung cancer risk.**     
   S. Xu, J. Shi, B. Li, X. Shu, R. Tao, H. Cai, W. Wen, S. Deppen, **X. M. Zhou**, L. Xu, J. Wang, J. Wu, Y. Yang, X. Guo, W. Zheng, J. Long, Q. Cai.  
-  _eBioMedicine_ (2026) (accepted)  
+  _eBioMedicine_ (2026) 134:106562 [DOI](https://doi.org/10.1016/j.ebiom.2026.106562)
 
 - **Before the critic: outcome-free audit of finite reference laws for interpretability-based discovery.**     
   M. Kim†, **W. Yuan**†, S. Park, **X. M. Zhou\***, T. H. Hwang*.       
