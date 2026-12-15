@@ -31,6 +31,10 @@ author_profile: true
 - **Guest Associate Editor**, Frontiers in Genetics,              2020 – 2024
 
 ## Conference and Workshop Organization
+- **Program Committee**, 31th Annual International Conference on Research in Computational Molecular Biology (RECOMB), May 17-20, 2027, Toronto, Canada
+  
+- **Program Committee**, The 2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM), Dec 1-4, 2026, Dallas, USA
+  
 - **Conference Organization Committee and Co-Chair**, MICCAI Workshop on Medical Imaging Analysis for Spatial Omics (MISO), Sep 27-Oct 11, 2026, Strasbourg, France
 
 - **Program Committee**, 30th Annual International Conference on Research in Computational Molecular Biology (RECOMB), May 26-29, 2026, Thessaloniki, Greece
@@ -53,6 +57,7 @@ author_profile: true
 - **Reviewer**, International Conference on System Sciences (HICSS)  2026           
 
 ## Grant Review Service
+- **Panelist**, National Science Foundation (NSF) Review Panel for CAREER  2026   
 - **Panelist**, National Science Foundation (NSF) Review Panel for the Computer and Information and Science and Engineering Directorate  2026        
 - **Reviewer**, Florida Department of Health (FLDOH) Biomedical Research Program 2025, 2026                   
 - **Reviewer**, Weill Cornell Medicine Clinical and Translational Science Center Pilot Grants 2025          
