@@ -7,7 +7,7 @@ author_profile: true
 
 ## Awards and Achievements
 - **Dec. 16, 2026**  
-  Congratulations to Yichen Henry Liu on receiving the prestigious <span style="color:green;"><strong>Graduate School Endowed Award – the Smriti Bardhan, Ph.D. Scholarship</strong></span>, which recognizes excellence in research conducted by a Graduate School student in the life or biological sciences.
+  Congratulations to **Yichen Henry Liu** on receiving the prestigious <span style="color:green;"><strong>Graduate School Endowed Award – the Smriti Bardhan, Ph.D. Scholarship</strong></span>, which recognizes excellence in research conducted by a Graduate School student in the life or biological sciences.
 - **Oct. 14, 2026**  
   Congratulations to **Maizie** on receiving the **Provost’s Faculty Grant for Immersion Vanderbilt** to support the Immersion Vanderbilt Cohort Project: Decoding Cell–Cell Communication and Disease-Relevant Injury Niches through Spatial Transcriptomics.
 - **Aug. 21, 2026**  
