@@ -25,11 +25,11 @@ Used Xin Maizie Zhou (X. M. Zhou) for publications after 2022.
 
 ## Preprints/Under Review
 - **ComFlow: an optimal transport framework for deciphering intra- and intercellular signaling landscapes in 2D and 3D tissue systems.**   
-  **M. B. Xie**, **Y. Zhu**, **Y. Hu**, **M. Kim**, **Y. H. Liu**, B. Li, M. Rafat, S. Meltzer, T. H. Hwang, Z. Cang*, Y. Zhao*, **X. M. Zhou**\*.          
+  **M. B. Xie**, **Y. Zhu**, **Y. Hu**, **M. Kim**, **Y. H. Liu**, B. Li, M. Rafat, S. Meltzer, T. H. Hwang, Z. Cang\*, Y. Zhao\*, **X. M. Zhou**\*.          
   _bioRxiv_ (2026)
   
 - **Capabilities and limitations of methods for clonal and phylogenetic inference from single-cell DNA sequencing data.**   
-  **W. Yuan**†, **K. Tang**†, L. Zhang, X. Mallory*, **X. M. Zhou**\*.          
+  **W. Yuan**†, **K. Tang**†, L. Zhang, X. Mallory\*, **X. M. Zhou**\*.          
   [_bioRxiv_ (2026)](https://www.biorxiv.org/content/10.64898/2026.11.30.770329v1)
   
 - **ComProg resolves spatial cell-cell communication into dynamic communication programs and receiver responses.**   
