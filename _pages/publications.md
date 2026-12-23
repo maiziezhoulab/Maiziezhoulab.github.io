@@ -26,7 +26,7 @@ Used Xin Maizie Zhou (X. M. Zhou) for publications after 2022.
 ## Preprints/Under Review
 - **ComFlow: an optimal transport framework for deciphering intra- and intercellular signaling landscapes in 2D and 3D tissue systems.**   
   **M. B. Xie**, **Y. Zhu**, **Y. Hu**, **M. Kim**, **Y. H. Liu**, B. Li, M. Rafat, S. Meltzer, T. H. Hwang, Z. Cang\*, Y. Zhao\*, **X. M. Zhou**\*.          
-  _bioRxiv_ (2026)
+  [_bioRxiv_ (2026)](https://www.biorxiv.org/content/10.64898/2026.12.18.775275v1)
   
 - **Capabilities and limitations of methods for clonal and phylogenetic inference from single-cell DNA sequencing data.**   
   **W. Yuan**†, **K. Tang**†, L. Zhang, X. Mallory\*, **X. M. Zhou**\*.          
@@ -98,7 +98,7 @@ Used Xin Maizie Zhou (X. M. Zhou) for publications after 2022.
   _eBioMedicine_ (2026) 134:106562 [DOI](https://doi.org/10.1016/j.ebiom.2026.106562)
 
 - **Before the critic: outcome-free audit of finite reference laws for interpretability-based discovery.**     
-  M. Kim†, **W. Yuan**†, S. Park, **X. M. Zhou\***, T. H. Hwang*.       
+  **M. Kim**†, **W. Yuan**†, S. Park, **X. M. Zhou\***, T. H. Hwang*.       
   _NeurIPS 2026 Workshop on Interp4Discovery_ (2026) (accepted)
     
 - **A little longer, a lot better: simulation-guided exploration of extended-length single-end barcoded reads for structural variant      detection.**  
